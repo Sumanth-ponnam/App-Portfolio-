@@ -1,0 +1,11 @@
+/* Education Section Styles */
+.education-section {
+  padding: 80px 40px;
+  background: #0f0f0f;
+}
+
+@media (max-width: 768px) {
+  .education-section {
+    padding: 60px 20px;
+  }
+}
